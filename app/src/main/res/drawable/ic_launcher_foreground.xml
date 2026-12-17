@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- آیکون لانچر: صلیب پزشکی داخل دفترچه -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,28a4,4 0 0 1 4,-4h32a4,4 0 0 1 4,4v52a4,4 0 0 1 -4,4h-32a4,4 0 0 1 -4,-4z" />
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M40,32h28v6h-28z" />
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M51,46h6v10h10v6h-10v10h-6v-10h-10v-6h10z" />
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M40,76h28v4h-28z" />
+</vector>

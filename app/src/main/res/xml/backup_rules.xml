@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- توکن‌ها هرگز در بکاپ ابری ذخیره نمی‌شوند -->
+    <exclude domain="sharedpref" path="nims_secure_prefs.xml" />
+    <exclude domain="sharedpref" path="nims_fallback_prefs.xml" />
+</full-backup-content>
