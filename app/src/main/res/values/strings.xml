@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== اپ ===== -->
+    <string name="app_name">کارآموزیار</string>
+    <string name="app_full_name">کارآموزیار — سامانه مدیریت کارآموزی پرستاری</string>
+
+    <!-- ===== مشترک ===== -->
+    <string name="action_ok">تأیید</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_confirm">تأیید و ادامه</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_close">بستن</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_add">افزودن</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_refresh">به‌روزرسانی</string>
+    <string name="action_search">جستجو</string>
+    <string name="action_next">بعدی</string>
+    <string name="action_previous">قبلی</string>
+    <string name="label_online">آنلاین</string>
+    <string name="label_offline">آفلاین</string>
+    <string name="label_loading">در حال بارگذاری…</string>
+    <string name="label_none">—</string>
+    <string name="label_date">تاریخ</string>
+    <string name="label_time">ساعت</string>
+    <string name="label_hospital">بیمارستان</string>
+    <string name="label_department">بخش</string>
+    <string name="label_supervisor">مربی</string>
+    <string name="label_topic">موضوع</string>
+    <string name="label_session_number">شماره جلسه</string>
+    <string name="label_support_phone">تلفن پشتیبانی: %1$s</string>
+    <string name="support_phone_value">۰۲۱–۶۱۰۶۶۶۶۰</string>
+    <string name="format_score">%1$s از %2$s</string>
+    <string name="offline_banner">حالت آفلاین؛ تغییرات پس از اتصال به اینترنت همگام می‌شود</string>
+
+    <!-- ===== ورود ===== -->
+    <string name="login_welcome_title">خوش آمدید</string>
+    <string name="login_welcome_subtitle">ورود دانشجویان کارآموزی پرستاری</string>
+    <string name="hint_student_number">شماره دانشجویی / نام کاربری</string>
+    <string name="hint_password">رمز عبور</string>
+    <string name="action_login">ورود</string>
+    <string name="login_forgot_password">رمز عبور را فراموش کرده‌ام</string>
+    <string name="forgot_help_title">راهنمای بازیابی رمز عبور</string>
+    <string name="forgot_help_body">برای بازیابی رمز عبور با دفتر آموزش دانشکده پرستاری تماس بگیرید یا درخواست خود را از طریق ربات تلگرام سامانه ارسال کنید. پس از تأیید هویت، رمز جدید برای شما اعلام می‌شود.</string>
+    <string name="login_invalid_input">شماره دانشجویی و رمز عبور را وارد کنید</string>
+    <string name="hint_server_url">آدرس سرور سامانه</string>
+    <string name="login_server_helper">مثال: https://nims.univ.ir یا http://192.168.1.10:8000 — مسیر api/v1 خودکار افزوده می‌شود</string>
+    <string name="login_error_server_invalid">آدرس سرور معتبر نیست؛ نمونه درست: https://nims.univ.ir</string>
+
+    <!-- ===== خانه ===== -->
+    <string name="home_header_role">دانشجوی کارآموزی</string>
+    <string name="home_label_student_number">شماره دانشجویی</string>
+    <string name="home_label_term">ترم</string>
+    <string name="home_label_group">گروه</string>
+    <string name="home_label_department">بخش فعلی</string>
+    <string name="home_label_professor">مربی</string>
+    <string name="home_stat_sessions_planned">جلسات برنامه‌ریزی‌شده</string>
+    <string name="home_stat_sessions_done">جلسات انجام‌شده</string>
+    <string name="home_stat_logbooks_total">لاگ‌بوک‌های ثبت‌شده</string>
+    <string name="home_stat_logbooks_approved">تأییدشده</string>
+    <string name="home_stat_logbooks_revision">نیازمند اصلاح</string>
+    <string name="home_progress_label">پیشرفت دوره: %1$s</string>
+    <string name="home_card_sessions">جلسات</string>
+    <string name="home_card_sessions_sub">برنامه و جزئیات جلسات</string>
+    <string name="home_card_logbook">ثبت لاگ‌بوک</string>
+    <string name="home_card_logbook_sub">گزارش روزانه کارآموزی</string>
+    <string name="home_card_skills">مهارت‌های بالینی</string>
+    <string name="home_card_skills_sub">بانک مهارت‌ها</string>
+    <string name="home_card_messages">پیام‌های استاد</string>
+    <string name="home_card_messages_sub">پیام‌ها و اطلاعیه‌ها</string>
+    <string name="home_card_performance">گزارش عملکرد</string>
+    <string name="home_card_performance_sub">ارزیابی خودکار و نمرات</string>
+    <string name="home_card_schedule">برنامه کارآموزی</string>
+    <string name="home_card_schedule_sub">تقویم دوره</string>
+    <string name="home_last_sync">آخرین همگام‌سازی: %1$s</string>
+    <string name="home_pending_sync_count">%1$s مورد در انتظار همگام‌سازی</string>
+    <string name="home_unread_messages">%1$s پیام خوانده‌نشده</string>
+
+    <!-- ===== جلسات ===== -->
+    <string name="sessions_title">جلسات کارآموزی</string>
+    <string name="sessions_empty_title">جلسه‌ای ثبت نشده است</string>
+    <string name="sessions_empty_subtitle">پس از همگام‌سازی، برنامه جلسات نمایش داده می‌شود</string>
+    <string name="session_number">جلسه %1$s</string>
+    <string name="session_time_range">ساعت %1$s تا %2$s</string>
+    <string name="session_detail_title">جزئیات جلسه</string>
+    <string name="session_action_create_logbook">ثبت لاگ‌بوک برای این جلسه</string>
+    <string name="session_action_view_logbook">مشاهده لاگ‌بوک این جلسه</string>
+    <string name="session_logbook_exists_hint">برای این جلسه قبلاً لاگ‌بوک ثبت شده است</string>
+
+    <!-- ===== فهرست لاگ‌بوک ===== -->
+    <string name="logbooks_title">لاگ‌بوک‌ها</string>
+    <string name="logbooks_empty_title">لاگ‌بوکی ثبت نشده است</string>
+    <string name="logbooks_empty_subtitle">از جلسات مربوطه، لاگ‌بوک جدید ثبت کنید</string>
+    <string name="logbook_fab_new">لاگ‌بوک جدید</string>
+    <string name="logbook_filter_all">همه</string>
+    <string name="dialog_select_session_title">انتخاب جلسه</string>
+    <string name="dialog_select_session_empty">همه جلسات دارای لاگ‌بوک هستند</string>
+    <string name="logbook_pending_sync">در انتظار همگام‌سازی</string>
+    <string name="logbook_sync_error_prefix">خطای همگام‌سازی: %1$s</string>
+    <string name="logbook_item_session">جلسه %1$s — %2$s</string>
+
+    <!-- ===== وضعیت لاگ‌بوک ===== -->
+    <string name="status_draft">پیش‌نویس</string>
+    <string name="status_draft_desc">گزارش ثبت شده اما هنوز ارسال نشده است</string>
+    <string name="status_submitted">ارسال‌شده</string>
+    <string name="status_submitted_desc">گزارش ارسال شد و در انتظار بررسی استاد است</string>
+    <string name="status_under_review">در حال بررسی</string>
+    <string name="status_under_review_desc">استاد در حال بررسی گزارش شماست</string>
+    <string name="status_revision_required">نیازمند اصلاح</string>
+    <string name="status_revision_required_desc">استاد اصلاح گزارش را درخواست کرده است</string>
+    <string name="status_approved">تأییدشده</string>
+    <string name="status_approved_desc">گزارش توسط استاد تأیید شد</string>
+    <string name="status_rejected">ردشده</string>
+    <string name="status_rejected_desc">گزارش رد شد؛ با مربی خود هماهنگ کنید</string>
+
+    <!-- ===== فرم لاگ‌بوک ===== -->
+    <string name="form_title">ثبت لاگ‌بوک</string>
+    <string name="form_step_1">جلسه</string>
+    <string name="form_step_2">فعالیت‌ها</string>
+    <string name="form_step_3">گزارش علمی</string>
+    <string name="form_step_4">تفکر بالینی</string>
+    <string name="form_step_5">خودارزیابی</string>
+    <string name="form_step_6">ارسال</string>
+    <string name="form_saved_at">ذخیره شد در %1$s</string>
+    <string name="form_saving">در حال ذخیره…</string>
+    <string name="form_save_failed">ذخیره خودکار ناموفق بود</string>
+    <string name="form_autosave_hint">تغییرات به‌صورت خودکار ذخیره می‌شود</string>
+    <string name="form_locked_approved">این گزارش تأیید شده است و فقط-خواندنی است؛ امکان ویرایش آن وجود ندارد.</string>
+    <string name="form_locked_other">این گزارش در وضعیت فعلی قابل ویرایش نیست.</string>
+    <string name="form_revision_comment">بازخورد مربی: %1$s</string>
+    <string name="attendance_title">وضعیت حضور</string>
+    <string name="attendance_present">حاضر</string>
+    <string name="attendance_absent">غایب</string>
+    <string name="attendance_excused">غیبت موجه</string>
+    <string name="field_activities_summary">شرح فعالیت‌ها</string>
+    <string name="hint_activities_summary">شرح مختصر فعالیت‌ها و کارهای انجام‌شده در این جلسه…</string>
+    <string name="skills_in_session_title">مهارت‌های انجام‌شده</string>
+    <string name="skill_add">افزودن مهارت</string>
+    <string name="skill_remove">حذف مهارت</string>
+    <string name="skill_picker_title">انتخاب مهارت</string>
+    <string name="skill_picker_custom">مهارت دلخواه (خارج از بانک مهارت)</string>
+    <string name="skill_field_custom_name">نام مهارت</string>
+    <string name="skill_field_count">تعداد انجام</string>
+    <string name="skill_field_participation">سطح مشارکت</string>
+    <string name="participation_1">مشاهده</string>
+    <string name="participation_2">با راهنمایی</string>
+    <string name="participation_3">با نظارت مستقیم</string>
+    <string name="participation_4">مستقل در محدوده صلاحیت</string>
+    <string name="skill_field_mastery">تسلط</string>
+    <string name="skill_mastery_value">تسلط: %1$s</string>
+    <string name="skill_field_needs_retraining">نیاز به آموزش مجدد</string>
+    <string name="skill_field_notes">توضیحات</string>
+    <string name="skill_empty_in_form">هنوز مهارتی ثبت نشده است</string>
+    <string name="field_learnings">مهم‌ترین آموخته‌های علمی</string>
+    <string name="field_new_skills">مهارت‌های جدید</string>
+    <string name="field_observed_problems">مشکلات بالینی مشاهده‌شده</string>
+    <string name="field_educational_challenges">چالش‌های آموزشی</string>
+    <string name="field_clinical_situation">تحلیل یک موقعیت بالینی</string>
+    <string name="field_study_needs">نیازهای مطالعه بیشتر</string>
+    <string name="field_next_session_plan">برنامه یادگیری جلسه آینده</string>
+
+    <!-- ===== تفکر بالینی ===== -->
+    <string name="think_title">تفکر بالینی</string>
+    <string name="think_situation">شرح موقعیت</string>
+    <string name="think_main_problem">مشکل اصلی بیمار</string>
+    <string name="think_data_gathering">جمع‌آوری داده‌ها و شواهد</string>
+    <string name="think_priorities">اولویت‌بندی مشکلات</string>
+    <string name="think_nursing_diagnoses">تشخیص‌های پرستاری</string>
+    <string name="think_care_goals">اهداف مراقبتی</string>
+    <string name="think_interventions">مداخلات پرستاری</string>
+    <string name="think_evaluation">ارزشیابی از مداخلات</string>
+
+    <!-- ===== خودارزیابی ===== -->
+    <string name="self_title">خودارزیابی</string>
+    <string name="self_scale_hint">امتیاز: %1$s از ۵</string>
+    <string name="self_theoretical_knowledge">دانش نظری</string>
+    <string name="self_practical_skill">مهارت عملی</string>
+    <string name="self_critical_thinking">تفکر انتقادی</string>
+    <string name="self_patient_communication">ارتباط با بیمار</string>
+    <string name="self_professional_ethics">اخلاق حرفه‌ای</string>
+    <string name="self_patient_safety">ایمنی بیمار</string>
+    <string name="self_time_management">مدیریت زمان</string>
+    <string name="self_clinical_confidence">اعتمادبه‌نفس بالینی</string>
+
+    <!-- ===== ارسال نهایی ===== -->
+    <string name="submit_title">بررسی نهایی و ارسال</string>
+    <string name="submit_summary_title">خلاصه گزارش</string>
+    <string name="submit_incomplete_title">موارد ناقص</string>
+    <string name="submit_incomplete_none">همه موارد مهم تکمیل شده است</string>
+    <string name="submit_confirm_title">ارسال نهایی گزارش</string>
+    <string name="submit_confirm_text">پس از ارسال، گزارش برای بررسی استاد ارسال می‌شود و تا تعیین وضعیت امکان ویرایش وجود ندارد. ادامه می‌دهید؟</string>
+    <string name="submit_confirm_with_incomplete">برخی موارد مهم تکمیل نشده است. در صورت ادامه، گزارش با موارد ناقص ارسال می‌شود:</string>
+    <string name="submit_success">گزارش با موفقیت ارسال شد</string>
+    <string name="incomplete_activities">شرح فعالیت‌ها خالی است</string>
+    <string name="incomplete_learnings">آموخته‌های علمی خالی است</string>
+    <string name="incomplete_skills">حداقل یک مهارت ثبت کنید</string>
+    <string name="incomplete_think_situation">شرح موقعیت در تفکر بالینی خالی است</string>
+    <string name="incomplete_think_problem">مشکل اصلی بیمار خالی است</string>
+    <string name="incomplete_think_diagnoses">تشخیص‌های پرستاری خالی است</string>
+    <string name="incomplete_think_interventions">مداخلات پرستاری خالی است</string>
+
+    <!-- ===== جزئیات لاگ‌بوک ===== -->
+    <string name="logbook_detail_title">جزئیات لاگ‌بوک</string>
+    <string name="detail_history_title">تاریخچه وضعیت</string>
+    <string name="detail_history_empty">تاریخچه‌ای ثبت نشده است</string>
+    <string name="detail_reviewer">توسط: %1$s</string>
+    <string name="detail_comment">توضیح: %1$s</string>
+    <string name="detail_waiting_review">گزارش در انتظار بررسی استاد است.</string>
+    <string name="detail_section_session">مشخصات جلسه</string>
+    <string name="detail_section_activities">فعالیت‌های بالینی</string>
+    <string name="detail_section_skills">مهارت‌های انجام‌شده</string>
+    <string name="detail_section_report">گزارش علمی</string>
+    <string name="detail_section_thinking">تفکر بالینی</string>
+    <string name="detail_section_self_assessment">خودارزیابی</string>
+
+    <!-- ===== بانک مهارت ===== -->
+    <string name="skills_title">بانک مهارت‌های بالینی</string>
+    <string name="skills_search_hint">جستجوی مهارت…</string>
+    <string name="skills_category_all">همه بخش‌ها</string>
+    <string name="skills_empty_title">مهارتی یافت نشد</string>
+    <string name="skills_empty_subtitle">با تغییر عبارت جستجو یا دسته دوباره تلاش کنید</string>
+    <string name="skill_label_importance">اهمیت: %1$s</string>
+    <string name="skill_label_expected_count">تعداد مورد انتظار: %1$s</string>
+    <string name="skill_label_prerequisites">پیش‌نیازها</string>
+    <string name="skill_label_criteria">معیار ارزیابی</string>
+    <string name="skill_label_resource">منبع آموزشی</string>
+    <string name="skill_label_description">توضیحات</string>
+
+    <!-- ===== پیام‌ها ===== -->
+    <string name="messages_title">پیام‌ها و اطلاعیه‌ها</string>
+    <string name="messages_empty_title">پیامی وجود ندارد</string>
+    <string name="messages_empty_subtitle">پیام‌های استاد و اطلاعیه‌ها اینجا نمایش داده می‌شوند</string>
+    <string name="message_type_personal">شخصی</string>
+    <string name="message_type_reminder">یادآوری</string>
+    <string name="message_type_revision_request">درخواست اصلاح</string>
+    <string name="message_type_approval">تأیید</string>
+    <string name="message_type_announcement">اطلاعیه</string>
+    <string name="message_type_notification">اطلاع‌رسانی</string>
+    <string name="message_detail_title">جزئیات پیام</string>
+    <string name="message_sender">فرستنده: %1$s</string>
+
+    <!-- ===== گزارش عملکرد ===== -->
+    <string name="performance_title">گزارش عملکرد</string>
+    <string name="performance_total_score">امتیاز کل</string>
+    <string name="performance_score_from_100">%1$s از ۱۰۰</string>
+    <string name="performance_auto_section">شاخص‌های ارزیابی خودکار</string>
+    <string name="performance_auto_note">ارزیابی خودکار صرفاً پیشنهاد آموزشی است و مبنای نمره نهایی نیست</string>
+    <string name="performance_summary_title">پیشنهاد آموزشی سیستم</string>
+    <string name="performance_professor_section">نمرات استاد</string>
+    <string name="performance_professor_empty">نمره‌ای از استاد ثبت نشده است</string>
+    <string name="evaluation_midterm">میان‌ترم</string>
+    <string name="evaluation_final">پایان‌ترم</string>
+    <string name="eval_knowledge">دانش</string>
+    <string name="eval_clinical_skill">مهارت بالینی</string>
+    <string name="eval_critical_thinking">تفکر انتقادی</string>
+    <string name="eval_ethics">اخلاق حرفه‌ای</string>
+    <string name="eval_communication">ارتباط با بیمار</string>
+    <string name="eval_strengths">نقاط قوت</string>
+    <string name="eval_weaknesses">نقاط ضعف</string>
+    <string name="eval_improvement_plan">برنامه بهبود</string>
+    <string name="eval_comment">توضیحات استاد</string>
+    <string name="performance_weight">وزن: %1$s٪</string>
+    <string name="performance_cached_hint">داده‌های ذخیره‌شده (آفلاین)</string>
+    <string name="performance_empty_title">گزارشی موجود نیست</string>
+    <string name="performance_empty_subtitle">پس از اتصال به اینترنت، گزارش عملکرد دریافت می‌شود</string>
+
+    <!-- ===== تنظیمات ===== -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_section_account">حساب کاربری</string>
+    <string name="settings_section_sync">همگام‌سازی</string>
+    <string name="settings_section_telegram">اتصال تلگرام</string>
+    <string name="settings_section_about">درباره برنامه</string>
+    <string name="settings_logout">خروج از حساب کاربری</string>
+    <string name="settings_last_sync">آخرین همگام‌سازی: %1$s</string>
+    <string name="settings_last_sync_never">هنوز همگام‌سازی انجام نشده است</string>
+    <string name="settings_sync_result_success">آخرین همگام‌سازی موفق بود</string>
+    <string name="settings_sync_result_error">آخرین همگام‌سازی با خطا مواجه شد</string>
+    <string name="settings_pending_count">موارد در صف ارسال: %1$s</string>
+    <string name="settings_blocked_count">موارد خطادار: %1$s</string>
+    <string name="settings_action_sync_now">همگام‌سازی اکنون</string>
+    <string name="settings_action_retry_failed">تلاش مجدد موارد خطادار</string>
+    <string name="settings_syncing">در حال همگام‌سازی…</string>
+    <string name="settings_sync_done">همگام‌سازی انجام شد</string>
+    <string name="settings_auto_sync_hint">با اتصال مجدد اینترنت، همگام‌سازی به‌صورت خودکار انجام می‌شود</string>
+    <string name="telegram_linked">اتصال برقرار است: %1$s</string>
+    <string name="telegram_not_linked">حساب تلگرام متصل نیست</string>
+    <string name="telegram_action_link">دریافت کد اتصال</string>
+    <string name="telegram_otp_title">کد اتصال تلگرام</string>
+    <string name="telegram_otp_instructions">این کد را در ربات تلگرام سامانه وارد کنید تا اتصال برقرار شود.</string>
+    <string name="telegram_otp_expires">اعتبار کد: %1$s ثانیه</string>
+    <string name="telegram_action_unlink">قطع اتصال</string>
+    <string name="telegram_link_failed">دریافت کد اتصال ناموفق بود</string>
+    <string name="app_version">نسخه: %1$s</string>
+    <string name="logout_confirm_title">خروج از حساب</string>
+    <string name="logout_confirm_text">با خروج، داده‌های محلی شما از این دستگاه پاک می‌شود. آیا مطمئن هستید؟</string>
+
+    <!-- ===== تعارض نسخه و همگام‌سازی ===== -->
+    <string name="conflict_dialog_title">تعارض نسخه</string>
+    <string name="conflict_dialog_text">در همگام‌سازی، نسخه سرور حفظ شد و نسخه شما در آرشیو تعارض بایگانی گردید. هیچ داده‌ای حذف نشده است.</string>
+    <string name="conflict_dialog_reason">دلیل: %1$s</string>
+    <string name="conflict_dialog_ack">متوجه شدم</string>
+
+    <!-- ===== خطاها (نگاشت کدهای API) ===== -->
+    <string name="error_network">ارتباط با سرور برقرار نشد؛ اتصال اینترنت را بررسی کنید</string>
+    <string name="error_invalid_credentials">شماره دانشجویی یا رمز عبور نادرست است</string>
+    <string name="error_forbidden">شما اجازه دسترسی به این بخش را ندارید</string>
+    <string name="error_not_found">اطلاعات مورد نظر یافت نشد</string>
+    <string name="error_validation">اطلاعات ارسالی معتبر نیست</string>
+    <string name="error_conflict_version">تعارض نسخه رخ داد؛ اطلاعات از سرور به‌روزرسانی شد</string>
+    <string name="error_locked_approved">گزارش تأییدشده قابل ویرایش نیست</string>
+    <string name="error_duplicate">این اطلاعات قبلاً ثبت شده است</string>
+    <string name="error_idempotent_replay">این درخواست قبلاً پردازش شده است</string>
+    <string name="error_unknown">خطای غیرمنتظره رخ داد</string>
+    <string name="error_session_expired">نشست شما منقضی شده است؛ دوباره وارد شوید</string>
+
+    <!-- ===== تکمیلی UI پایه (تم/کامپوننت/ناوبری/ورود/خانه/جلسات/میزبان‌های مسیر) ===== -->
+    <string name="action_saved">ذخیره شد</string>
+    <string name="login_error_username_required">شماره دانشجویی / نام کاربری را وارد کنید</string>
+    <string name="login_error_username_invalid">نام کاربری فقط حروف لاتین و رقم است (مثال: st4021)</string>
+    <string name="login_error_password_required">رمز عبور را وارد کنید</string>
+    <string name="login_error_password_short">رمز عبور باید حداقل ۴ کاراکتر باشد</string>
+    <string name="login_show_password">نمایش رمز عبور</string>
+    <string name="login_hide_password">پنهان‌کردن رمز عبور</string>
+    <string name="form_new_title">ایجاد گزارش جدید</string>
+    <string name="form_pick_session_subtitle">جلسه موردنظر برای ثبت گزارش را انتخاب کنید</string>
+    <string name="form_action_save_draft">ذخیره پیش‌نویس</string>
+    <string name="form_action_submit">ارسال نهایی</string>
+    <string name="detail_edit_button">ویرایش گزارش</string>
+    <string name="session_logbook_new_loading">در حال آماده‌سازی گزارش جدید…</string>
+    <string name="session_logbook_attendance">وضعیت حضور: %1$s</string>
+    <string name="skills_count">%1$s مهارت</string>
+    <string name="messages_count">%1$s پیام</string>
+    <string name="logbooks_count">%1$s گزارش</string>
+    <string name="skill_count_value">تعداد انجام: %1$s</string>
+</resources>
