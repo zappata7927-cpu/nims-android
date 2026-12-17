@@ -76,4 +76,4 @@ fun rememberIsOnline(connectivityObserver: ConnectivityObserver): Boolean =
         key1 = connectivityObserver,
     ) {
         connectivityObserver.isOnline.collect { value = it }
-    }
+    }.value

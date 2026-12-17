@@ -4,6 +4,7 @@ import ir.nursing.nims.student.core.util.ApiErrorCode
 import ir.nursing.nims.student.core.util.AppError
 import ir.nursing.nims.student.core.util.AppResult
 import ir.nursing.nims.student.data.remote.dto.ErrorResponse
+import kotlinx.coroutines.CancellationException
 import kotlinx.serialization.json.Json
 import retrofit2.HttpException
 import java.io.IOException

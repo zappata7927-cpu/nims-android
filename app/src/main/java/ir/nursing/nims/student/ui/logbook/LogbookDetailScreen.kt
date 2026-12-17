@@ -50,6 +50,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import ir.nursing.nims.student.core.util.Formatters
+import ir.nursing.nims.student.domain.model.Logbook
 import ir.nursing.nims.student.domain.model.LogbookStatus
 import ir.nursing.nims.student.domain.model.StatusHistoryEntry
 

@@ -99,7 +99,7 @@ fun LogbookFormScreen(
     var showSubmitConfirm by rememberSaveable { mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
-        viewModel.start(sessionId = sessionId, logbookId = logbookId)
+        viewModel.start(sessionIdArg = sessionId, logbookIdArg = logbookId)
     }
 
     LaunchedEffect(state.submittedDone) {
@@ -755,7 +755,7 @@ private fun StepSkills(
 private fun SkillRecordEditorCard(
     record: SkillRecord,
     readOnly: Boolean,
-    onChange: (SkillRecord) -> Unit,
+    onChange: ((SkillRecord) -> SkillRecord) -> Unit,
     onRemove: () -> Unit,
 ) {
     Card(

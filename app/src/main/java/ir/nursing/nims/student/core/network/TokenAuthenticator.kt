@@ -1,6 +1,7 @@
 package ir.nursing.nims.student.core.network
 
 import ir.nursing.nims.student.core.datastore.TokenStore
+import ir.nursing.nims.student.data.remote.dto.RefreshRequest
 import javax.inject.Inject
 import javax.inject.Singleton
 import kotlinx.coroutines.runBlocking

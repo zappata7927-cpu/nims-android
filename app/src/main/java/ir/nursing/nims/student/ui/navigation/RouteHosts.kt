@@ -402,16 +402,16 @@ private fun LogbookQuickEditor(
                         )
                     }
                 }
-                !current.status.isEditable -> {
+                current?.status?.isEditable != true -> {
                     Column(
                         Modifier.fillMaxSize().padding(24.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
-                        StatusChip(status = current.status, withDescription = true)
+                        StatusChip(status = current?.status ?: LogbookStatus.DRAFT, withDescription = true)
                         Text(
                             text = stringResource(
-                                if (current.status.isApproved) R.string.form_locked_approved else R.string.form_locked_other,
+                                if (current?.status?.isApproved == true) R.string.form_locked_approved else R.string.form_locked_other,
                             ),
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -428,10 +428,10 @@ private fun LogbookQuickEditor(
                     ) {
                         OfflineBanner(visible = !isOnline)
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            StatusChip(current.status)
+                            StatusChip(current?.status ?: LogbookStatus.DRAFT)
                             Spacer(Modifier.size(12.dp))
                             Text(
-                                text = stringResource(R.string.session_number, Formatters.toPersianDigits(current.sessionNumber)),
+                                text = stringResource(R.string.session_number, Formatters.toPersianDigits(current?.sessionNumber ?: 0)),
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )

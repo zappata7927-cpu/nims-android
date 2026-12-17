@@ -10,6 +10,8 @@ import ir.nursing.nims.student.core.datastore.SettingsStore
 import ir.nursing.nims.student.core.network.HostSelectionInterceptor
 import ir.nursing.nims.student.core.util.AppError
 import ir.nursing.nims.student.core.util.ConnectivityObserver
+import ir.nursing.nims.student.core.util.onError
+import ir.nursing.nims.student.core.util.onSuccess
 import ir.nursing.nims.student.domain.repository.AuthRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted

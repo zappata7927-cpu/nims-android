@@ -6,6 +6,8 @@ import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import ir.nursing.nims.student.core.util.AppError
 import ir.nursing.nims.student.core.util.ConnectivityObserver
+import ir.nursing.nims.student.core.util.onError
+import ir.nursing.nims.student.core.util.onSuccess
 import ir.nursing.nims.student.domain.model.ClinicalSession
 import ir.nursing.nims.student.domain.repository.LogbookRepository
 import ir.nursing.nims.student.domain.repository.SessionRepository
